@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=download" />
+    <title>Iris Ong</title>
+</head>
+
+
+<div id = "header">
+    <div id="name">
+        Iris Ong
+    </div>
+
+    <div id="subtitle">
+        Data and Policy
+    </div>
+</div>
+
+<div id = "navigation">
+    <nav>
+        <ul class="nav-links">
+            <li><a href="#profile">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#works">Works</a></li>
+            <li><a href="#resume">Resume</a></li>
+        </ul>
+    </nav>
+</div>
+
+
+<body>
+    <div class = "main">
+
+    <!-- Profile -->
+        <div id = "profile">
+            <h1 class = "section">About</h1>
+
+            <div id = "profile-content">
+
+                <div id = "gradpic">
+                    <img src = "images/grad_profile_cropped.jpg">
+                </div>
+
+                <div id = "socials">
+                        <div class = "social">
+                            <a href = "mailto:irisong1202@gmail.com" target="_blank" rel="noopener noreferrer"><span class="ic--outline-email icon"></span></a>
+                        </div>
+
+                        <div class = "social">
+                            <a href = "https://github.com/irisong122" target="_blank" rel="noopener noreferrer"><span class="octicon--mark-github-24 icon"></span></a>
+                        </div>
+
+                        <div class = "social">
+                            <a href = "https://www.linkedin.com/in/iris-ong/" target="_blank" rel="noopener noreferrer"><span class="mdi--linkedin icon"></span></a>
+                        </div>
+                </div>
+
+                <div id = "bio">
+                    <p>
+                        Hello! My name is Iris. I am currently a Research Fellow at the 
+                        <a href = "https://electioninnovation.org/" target="_blank" rel="noopener noreferrer">Center for Election Innovation & Research </a> 
+                        where I focus on the applications of data analytics and visualizations to study election administration. 
+                    </p>
+
+                    <p>
+                        Previously, I worked at 
+                        <a href = "https://www.cartercenter.org/" target="_blank" rel="noopener noreferrer">The Carter Center </a> 
+                        with their Digital Threats to Democracy team. I focused on both
+                        domestic and international elections by assisting in social media monitoring, election observation, and researching voting behavior. 
+                        During this time, I also supported a study concerning people’s perceptions of election integrity in response to cyber threats.
+                    </p>
+
+                    <p>
+                        I studied at the Georgia Institute of Technology. I majored in International Affairs with 
+                        a minor in Economics and a concentration in Computer Science. 
+                    </p>
+
+                    <p>
+                        Outside of work, I enjoy listening to music, drawing, and exploring new places!
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <!-- Projects -->
+        <div id = "projects">
+            <h1 class = "section">Projects</h1>
+
+            <div id = "projects-grid">
+
+                <div id = "project1" class = "project">
+                    <div>
+                        <img src = "images/VREG.png">
+                    </div>
+
+                    <div class = "proj-description">
+                        <h3>Voter Registration Methods</h3>
+                        <p>Interactive dashboard</p>
+                    </div>
+                </div>
+
+                <div id = "project2" class = "project">
+                    <div>
+                        <img src = "images/predicted_terrorism.png">
+                    </div>
+
+                    <div class = "proj-description">
+                        <h3>Autocratic Regression and Terrorism</h3>
+                        <p>Capstone project</p>
+                    </div>
+                </div>
+
+                <div id = "project3" class = "project">
+                    <div>
+                        <img src = "images/VBED.png">
+                    </div>
+
+                    <div class = "proj-description">
+                        <h3>Early In-Person Voting Dates</h3>
+                        <p>Interactive visual</p>
+                    </div>
+                </div>
+
+                <div id = "project4" class = "project">
+                    <div>
+                        <img src = "images/georgia_results.png">
+                    </div>
+
+                    <div class = "proj-description">
+                        <h3>Georgia Election Results</h3>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Modal -->
+        <div id = "modal">
+            <!-- Voter Registration Methods -->
+             
+            <div id = "modal-1" class = "modal-content">
+                <div class = "close">
+                    <span>&times;</span>
+                </div>
+                <h1>Voter Registration Methods</h1>
+                <div class = "modal-description">
+                    <a href = "https://research-team-ceir.github.io/VREG-Expansion-Map/" target="_blank" rel="noopener noreferrer"><img src = "images/VREG.png" class = "darken-on-hover"></a>
+                    <p class = "description">
+                        An interactive dashboard that showcases the different voter registration methods across the US from
+                        2000 to 2026.
+                    </p>
+
+                    <p>
+                        <strong>Role: </strong>Data visualization
+                    </p>
+
+                    <p>
+                        <strong>Tools: </strong>JavaScript (D3.js), HTML, CSS
+                    </p>
+                </div>
+            </div>
+
+            <!-- Autocratic Regression and Terrorism -->
+            <div id = "modal-2" class = "modal-content">
+                <span class="close">&times;</span>
+                <h1>Autocratic Regression and Terrorism</h1>
+
+                <div class = "modal-description">
+                    <img src = "images/predicted_terrorism.png">
+                    <p class = "description">
+                        An analysis on the relationship between political accountability and terrorism in autocratizing
+                        states.
+                    </p>
+
+                    <p>
+                        <strong>Role: </strong>Data cleaning, data analysis, data visualization, writing
+                    </p>
+
+                    <p>
+                        <strong>Tools: </strong>R (ggplot2, dplyr, tidyr)
+                    </p>
+
+                    <p>
+                        <strong>Code: </strong><a href = "https://github.com/irisong122/Autocracy-and-Terrorism" target="_blank" rel="noopener noreferrer">Autocracy and Terrorism</a>
+                    </p>
+
+                    <p>
+                        <strong>Paper: </strong><a href = "pdfs/INTA 4500 Final Paper - Iris Ong.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Autocratic Regression and Terrorism -->
+            <div id = "modal-3" class = "modal-content">
+                <span class="close">&times;</span>
+                <h1>Early In-Person Voting Dates</h1>
+
+                <div class = "modal-description">
+                    <a href = "https://research-team-ceir.github.io/VBED-Dates-Early-In-Person/"  target="_blank" rel="noopener noreferrer"><img src = "images/VBED.png" class = "darken-on-hover"></a>
+                    <p class = "description">
+                        An interactive visual that illustrates early in-person voting periods for the 50 states and DC.
+                    </p>
+
+                    <p>
+                        <span>Role: </span>Data visualization
+                    </p>
+
+                    <p>
+                        Tools: D3.js, HTML, CSS
+                    </p>
+                    
+                </div>
+            </div>
+
+            <!-- Georgia Election Results -->
+            <div id = "modal-4" class = "modal-content">
+                <span class="close">&times;</span>
+                <h1>Georgia Election Results</h1>
+
+                <div class = "modal-description">
+                    <a href = "https://irisong122.github.io/Georgia-Election-Results/"  target="_blank" rel="noopener noreferrer"><img src = "images/georgia_results.png" class = "darken-on-hover"></a>
+                    <p class = "description">
+                        A Python script that scrapes election results from the secretary of state's website.
+                    </p>
+
+                    <p>
+                        Tools: Python (selenium, pandas)
+                    </p>
+
+                    <p>
+                        Code: <a href = "https://github.com/irisong122/Georgia-Election-Results"  target="_blank" rel="noopener noreferrer">GitHub</a>
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <!-- Works -->
+        <div id = "works">
+            <h1 class = "section">Other Work</h1>
+
+            <div>
+                <h3>Publications</h3>
+                <p>
+                    2026. "<a href = "https://link.springer.com/article/10.1007/s11109-026-10147-6" target="_blank" rel="noopener noreferrer">Hacking Voters' Trust in Democracy:  Panel Evidence on Safeguarding Confidence in Election Integrity.</a>"
+                    <i>Political Behavior.</i> DOI: 10.1007/s11109-026-10147-6.
+                </p>
+
+                <p>
+                    2026. "Democratic Discourse in Encrypted Spaces: WhatsApp's Role in the Online Environment During Sri Lanka's 2024 Elections."
+                    <i>In progress.</i>
+                </p>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- Resume -->
+        <div id = "resume">
+            <div class = "text-with-icon-gap">
+                <h1 class = "section">Resume</h1>
+                <a href = "pdfs/Resume_Iris_Ong.pdf" target="_blank" rel="noopener noreferrer"><span class="lsicon--export-filled"></span></a>
+            </div>
+
+            <h2>Education</h2>
+            <div class = "college">
+                <div class = "position-date">
+                    <p><b>Georgia Institute of Technology</b></p>
+                    <p>Dec 2025</p> 
+                </div>  
+                <p><i>Bachelor of Science</i></p>
+                <p>Major in International Affairs, Minor in Economics, Concentration in Computer Science</p>
+            </div>
+
+            <h2>Experience</h2>
+            <div class = "experience" id = "exp1">
+                <div class = "company-location">
+                    <p><b>The Center for Election Innovation & Research</b></p>
+                    <p class = "loc">Washington, D.C.</p>
+                </div>
+                <div class = "position-date">
+                    <p class = "position">Research Fellow</p>
+                    <p class = "date">Jan 2026 - Present</p>   
+                </div>
+
+                <ul>
+                    <li>
+                        Developed interactive D3.js visuals illustrating voter registration methods and the availability of early voting across US states and DC
+                    </li>
+                    <li>
+                        Analyzed mail ballot rejection rates from Ohio after the legislature removed the four-day grace period
+                    </li>
+                    <li>
+                        Conducted tracking and analysis of media reports concerning alleged noncitizens registering and voting
+                    </li>
+                </ul>
+
+                <div class = "position-date">
+                    <p class = "position">Data Intern</p>
+                    <p class = "date">Jun 2025 - Dec 2025</p>   
+                </div>
+
+                <ul>
+                    <li>
+                        Managed quality control in tracking the accessibility of active and inactive voter registrations data in each state’s website to identify discrepancies in data transparency
+                    </li>
+
+                    <li>
+                        Analyzed the implementation of automatic voter registration in the Great Lake states using R and Election Administration and Voting Survey (EAVS) data
+                    </li>
+                    <li>
+                        Created an internal memo on how technology is used to track, process, and tabulate mail ballots
+                    </li>
+                </ul>
+
+            </div>
+
+
+            <div class = "experience" id = "exp2">
+                <div class = "company-location">
+                    <p><b>Georgia Institute of Technology</b></p>
+                    <p class = "loc">Atlanta, GA</p>
+                </div>
+                <div class = "position-date">
+                    <p class = "position">Research Assistant</p>
+                    <p class = "date">Sep 2024 - Jun 2025</p>   
+                </div>
+
+                <ul>
+                    <li>
+                        Conducted a literature review on the applications of inoculation theory within political science and election integrity research
+                    </li>
+
+                    <li>
+                        Analyzed panel survey data concerning the effect of cyber threats on people’s perception of election integrity before and after the 2024 US presidential election
+                    </li>
+
+                    <li>
+                        Collected data on the various voting methods across US states, specifically highlighting differing election infrastructure and uses of technology
+                    </li>
+                </ul>
+                
+
+            </div>
+
+            <div class = "experience" id = "exp3">
+                <div class = "company-location">
+                    <p><b>The Carter Center</b></p>
+                    <p class = "loc">Atlanta, GA</p>
+                </div>
+                <div class = "position-date">
+                    <p class = "position">Digital Threats to Democracy Intern</p>
+                    <p class = "date">Aug 2024 - May 2025</p>   
+                </div>
+
+                <ul>
+                    <li>
+                        Supported election observation efforts during the US 2024 presidential election through data collection and data collection and data cleaning using R
+                    </li>
+
+                    <li>
+                        Supervised and coordinated a team of 20 data clerks in collecting and cleaning election observation data on election day
+                    </li>
+
+                    <li>
+                        Analyzed 56,000+ WhatsApp messages using Python for hate speech during the 2024 Sri Lankan elections 
+                    </li>
+
+                    <li>
+                        Developed a Python script using OCR to assist in transcribing and translating images sent in WhatsApp for further analysis, improving research efficiency
+                    </li>
+                </ul>
+                
+
+            </div>
+
+        </div>
+
+        <hr>
+
+    </div>
+
+    
+
+    <script src = "script.js"></script>
+</body>
+
+
+</html>
+
